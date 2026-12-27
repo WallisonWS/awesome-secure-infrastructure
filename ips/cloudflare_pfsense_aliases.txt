@@ -1,5 +1,5 @@
 # Lista de IPs do Cloudflare para colar no Alias do pfSense
-# Gerado em: 26/12/2026 17:31:38
+# Gerado em: 27/12/2026 05:06:59
 
 173.245.48.0/20
 103.21.244.0/22
