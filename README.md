@@ -1,5 +1,7 @@
 # 🛡️ Awesome Secure Infrastructure: FortiGate, Aruba, UniFi & Hikvision
 
+> 🌐 **Free online DNS, SSL/TLS, X.509, SPF/DKIM & Security Headers tools:** **[4DevTools — Cyber & Dev Hub](https://www.4devtools.com.br/ferramentas/dev-ia)** (zero signup, running on Cloudflare Workers).
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Security: Zero Trust](https://img.shields.io/badge/Security-Zero%20Trust-green.svg)](https://en.wikipedia.org/wiki/Zero_trust_security_model)
