@@ -12,8 +12,8 @@ O objetivo deste projeto é fornecer a desenvolvedores, SysAdmins e engenheiros 
 
 <!-- DAILY_TIP_START -->
 > [!TIP]
-> **Dica de Infraestrutura & Segurança (31/12/2026):**
-> **Dica de FortiGate:** Para monitorar o tráfego da VPN IPsec em tempo real pela CLI, utilize o comando `get vpn ipsec tunnel details`.
+> **Dica de Infraestrutura & Segurança (01/01/2027):**
+> **Dica de Aruba:** Use a flag `lacp` ao criar trunks de portas físicas (`trunk 21-22 trk1 lacp`) para garantir negociação dinâmica de links e evitar loops físicos acidentais na rede.
 <!-- DAILY_TIP_END -->
 
 <!-- CLOUDFLARE_IPS_START -->
