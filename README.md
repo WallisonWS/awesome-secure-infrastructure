@@ -25,7 +25,7 @@ O objetivo deste projeto é fornecer a desenvolvedores, SysAdmins e engenheiros 
 
 <!-- THREAT_FEED_START -->
 ### 🛡️ Threat Intelligence IP Feed (Blocklist Ativa)
-*   **Última atualização automática:** 01/01/2027 as 20:16 (UTC)
+*   **Última atualização automática:** 02/01/2027 as 06:56 (UTC)
 *   **IPs Maliciosos Ativos no Feed:** `1500`
 *   🔗 **URL do Feed Raw (Copie para seu Firewall):** `https://raw.githubusercontent.com/WallisonWS/awesome-secure-infrastructure/main/feeds/blocklist-active.txt`
 *   ⚙️ **Como usar no seu Firewall:**
